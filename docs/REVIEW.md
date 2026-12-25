@@ -1,5 +1,32 @@
 # Review and handoff
 
+## December 25, 2026: photoelastic redesign
+
+### Changes
+
+- The profile follows the current federicolopez.uy. "Build. Break. Bound.", its SVGs, its
+  fonts and `generate_assets.py` are gone.
+- The letters and pieces are captures of the site's WebGL renderer. See `DESIGN.md`.
+- Copy and dates come from the site's `lib/site.ts`. The AutoP2P link uses the
+  repository's current name, `autop2p-binance-p2p-bot`.
+
+### Verification
+
+- 375, 768 and 1440 px in light and dark, on GitHub's own page with this README rendered by
+  its Markdown API: every image loads, none lacks alt text, nothing overflows.
+- With GitHub's theme set against the system's, the right variant shows. With reduced
+  motion, only still images load.
+- The hero is 1.6 MB wide and 1.4 MB narrow. The whole page weighs about 3.6 MB on a
+  desktop and 3 MB on a phone, counting the hidden theme, which browsers also download.
+- The hero animates in Chromium 151, Firefox 157 and 162, and WebKit 26.5.
+- Not verified: the GitHub mobile apps, and the published profile, which needs the merge.
+
+### Suggested account change (not applied)
+
+The bio still says "Build. Break. Bound.". Suggested:
+
+> Co-founder & CTO @ REKON · Creator of ARGUS and AutoP2P · Founder @ Pentagoo Labs · Montevideo
+
 ## September 26, 2026: brand alignment and motion
 
 ### Changes

@@ -1,0 +1,7 @@
+{
+  "name": "profile-capture",
+  "private": true,
+  "type": "module",
+  "scripts": { "capture": "bun capture.ts" },
+  "dependencies": { "playwright": "1.62.0" }
+}

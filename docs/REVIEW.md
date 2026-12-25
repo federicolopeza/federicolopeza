@@ -19,11 +19,13 @@
 - The hero is 1.6 MB wide and 1.4 MB narrow. The whole page weighs about 3.6 MB on a
   desktop and 3 MB on a phone, counting the hidden theme, which browsers also download.
 - The hero animates in Chromium 151, Firefox 157 and 162, and WebKit 26.5.
-- Not verified: the GitHub mobile apps, and the published profile, which needs the merge.
+- The published profile passes the same checks at the three widths in both themes, and with
+  reduced motion.
+- Not verified: the GitHub mobile apps.
 
-### Suggested account change (not applied)
+### Account change
 
-The bio still says "Build. Break. Bound.". Suggested:
+The GitHub bio no longer says "Build. Break. Bound.":
 
 > Co-founder & CTO @ REKON · Creator of ARGUS and AutoP2P · Founder @ Pentagoo Labs · Montevideo
 
